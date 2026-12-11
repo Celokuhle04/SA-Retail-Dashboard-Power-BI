@@ -41,4 +41,4 @@ This project analyses brick-and-mortar retail trade to uncover trends, seasonali
 Statistics South Africa - Retail Trade Sales P6242.1
 
 ## Author
-*Celokuhle Sandise Ntete* - Junior Data Analyst | Honours Mathematics 
+*Celokuhle Sandise Ntete* - Junior Data Analyst | BSc Honours Mathematics 
